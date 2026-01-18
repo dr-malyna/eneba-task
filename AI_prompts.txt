@@ -1,0 +1,9 @@
+1. I already did the datatabse called 'eneba' on xampp phpmyadmin, created 2 tables: games and price_list. In games there are ID, game_name, platform and product_year. In price_list there are game_ID, region, price and discount columns. Please design a simple web application with a homepage that lists games and includes a search feature. Use React for the frontend and a Node.js backend with a SQL database. The app should only implement the homepage and search functionality, without cart, login, or favorites logic. Provide a clear project structure. Use the attached screenshot. 
+
+2. Please write how to install and run React for this project step-by-step. 
+
+3. Improve the UI styling to closely resemble Eneba’s design: a purple gradient background, a modern top search bar with a logo, white transparent icons.
+
+4. Enhance the UI with modern effects such as soft shadows, glassmorphism transparency for the search bar, smooth hover animations.
+
+5. Suggest a free online hosting websites for this project with easy database migration. 
